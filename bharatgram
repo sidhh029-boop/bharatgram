@@ -1,0 +1,7 @@
+/android
+/ios
+/lib
+/assets
+/pubspec.yaml
+/README.md
+/.github/workflows/flutter_apk.yml
